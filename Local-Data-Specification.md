@@ -27,6 +27,8 @@ Then, this JSON is Base64Url encoded to form the first part of the JOSE.
 
 ##Payload
 
+jsdhfjdhj
+
 ```json
 {  
    "ver":"1.0.0",
