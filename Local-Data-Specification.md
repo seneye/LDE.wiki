@@ -28,7 +28,31 @@ Then, this JSON is Base64Url encoded to form the first part of the JOSE.
 ##Payload
 
 ```json
- 
+{  
+   "ver":"1.0.0",
+   "SUD":{  
+      "id":"F5001E4050F9D1B6AE0B84A60D002004",
+      "name":"SUD Device",
+      "type":3,
+      "TS":1486116880,
+      "data":{  
+         "S":{  
+            "W":1,
+            "T":0,
+            "P":0,
+            "N":0,
+            "S":0,
+            "K":0
+         },
+         "T":26.125,
+         "P":8.66,
+         "N":0.010,
+         "K":0,
+         "L":0,
+         "A":0
+      }
+   }
+}
 ```
  
 
