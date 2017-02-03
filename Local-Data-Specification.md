@@ -76,7 +76,7 @@ The payload is then Base64Url encoded to form the second part of the JOSE.
 
 |  Key    |   Description  | Data Type
 |---------|:---------------|:---------
-|   S     | Status        |   JSON object
+|   S     | SUD Status        |   JSON object
 |   T     | Temperature     | Float
 |   P     | pH - missing if slide error    | Float 
 |   N     | NH3 - missing if slide error   | Float
