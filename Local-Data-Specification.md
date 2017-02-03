@@ -60,7 +60,7 @@ The payload is then Base64Url encoded to form the second part of the JOSE.
 ### Payload JSON description
 
 #### "Ver"
-* SUD firmware version
+* Version number
 
 #### "SUD" : Contains SUD information and data
 
